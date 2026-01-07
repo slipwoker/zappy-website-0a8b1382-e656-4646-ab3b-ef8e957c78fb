@@ -1,0 +1,53 @@
+# חינוך אפ — Generative Engine Optimization Map
+
+> A חינוך business.
+
+---
+
+## Pages
+
+### Home
+https://-0a8b1382.zappy5.app
+Base44 - Build useful apps with authentication and login interface for accessing the Base44 application platform. Secure, fast, and intuitive application development.
+
+### WelcomePage
+https://-0a8b1382.zappy5.app/apps/6859c9845c7c761e1fbeda9c/editor/preview/WelcomePage
+Welcome to Base44 - Your modern web platform for creating beautiful, professional websites with ease. Experience the future of web design.
+
+### Register
+https://-0a8b1382.zappy5.app/register
+Create your Base44 account to access powerful website building tools and modern design features.
+
+## Legal & Policy
+
+### Privacy Policy
+https://-0a8b1382.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-0a8b1382.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-0a8b1382.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About חינוך אפ
+חינוך אפ is a business in the חינוך industry.
+
+## Target Audience
+הורים וילדים
+
+## Industry
+חינוך
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-0a8b1382.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-0a8b1382.zappy5.app/robots.txt
